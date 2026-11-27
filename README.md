@@ -34,8 +34,9 @@ This site is a living example of **Docs as Code**:
 
 - **Static Site Generator:** [Zensical](https://zensical.com)
 - **Formatting:** Extended Markdown (Admonitions, Mermaid.js, MathJax)
+- **Prose linting:** Vale with Microsoft style rules (optional; review reported suggestions according to context).
 - **Deployment:** GitHub Pages
-- **Automation:** GitHub Actions for automated builds and link checking.
+- **Automation:** GitHub Actions builds and deploys the site. Run `check_links.ps1` manually in PowerShell to check local links.
 
 ---
 
@@ -45,7 +46,7 @@ To run this knowledge base on your local machine:
 
 ### Prerequisites
 
-- **Python 3.11+** installed on your system.
+- **Python 3.13** installed on your system.
 - A terminal or command prompt.
 
 ### Installation
@@ -62,7 +63,7 @@ python3 -m venv .venv
 source .venv/bin/activate
     
 # Install Zensical
-pip install zensical
+pip install zensical==0.0.45
 ```
 
 Windows
@@ -75,7 +76,7 @@ python -m venv .venv
 .venv\Scripts\activate
 
 # Install Zensical
-pip install zensical
+pip install zensical==0.0.45
 ```
 
 ### Serving the site

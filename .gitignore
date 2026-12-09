@@ -12,3 +12,6 @@ venv/
 # Operating system junk files
 .DS_Store
 Thumbs.db
+
+# Internal skills
+.agents/
